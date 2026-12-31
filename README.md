@@ -19,7 +19,7 @@
 ### About Me
 
 - 🔭 I’m currently working on **Fluig & ABL Projects for Saur Equipamentos S.A**.
-- 🌱 I’m currently learning **Java and Spring Boot**.
+- 🌱 I’m currently learning **Swift and SQL**.
 
 ---
 
@@ -32,6 +32,7 @@
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>&nbsp;
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />&nbsp;
   <img src="https://img.shields.io/badge/OpenEdge_ABL-5BC236?style=for-the-badge&logoColor=white&labelColor=2B2B2B" alt="Progress ABL" />&nbsp;
+  <img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white&labelColor=2B2B2B" alt="Swift (Learning)" />
   <br>
   
   <h4>Frameworks & Libraries</h4>
