@@ -16,7 +16,7 @@
 ### Sobre Mim
 
 - 🔭 Atualmente trabalhando em **Projetos Fluig e ABL para Saur Equipamentos S.A**.
-- 🌱 Atualmente aprendendo **Java e Spring Boot**.
+- 🌱 Atualmente aprendendo **Swift e SQL**.
 
 ---
 
@@ -25,7 +25,8 @@
 <div align="left">
   <h4>Linguagens</h4>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>&nbsp;
-  <img src="https://img.shields.io/badge/OpenEdge_ABL-5BC236?style=for-the-badge&logoColor=white&labelColor=2B2B2B" alt="OpenEdge ABL" />&nbsp;
+    <img src="https://img.shields.io/badge/OpenEdge_ABL-5BC236?style=for-the-badge&logo=progress&logoColor=white" alt="Progress OpenEdge ABL" />&nbsp;
+  <img src="https://img.shields.io/badge/Swift (Aprendendo)-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift (Aprendendo)" />
   <br>
   
   <h4>Frameworks e Bibliotecas</h4>
