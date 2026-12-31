@@ -23,6 +23,18 @@
 
 ---
 
+### Projects
+
+#### [Teleport Cursor](https://github.com/gabriellinn/teleport-cursor)
+
+A macOS menu bar app that moves the cursor from one display to another with a shortcut and remembers where it was on each one. Written in Swift. [Download it](https://github.com/gabriellinn/teleport-cursor/releases/latest)
+
+#### [Conselho Tutelar](https://github.com/gabriellinn/conselho-tutelar)
+
+A system our school team built so the child protection council of Panambi, Brazil, can manage its cases. Written with React, Node.js and MySQL. [Open the system](https://conselho-tutelar-front.vercel.app/)
+
+---
+
 ### Stack
 
 <div align="left">
